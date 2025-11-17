@@ -1,0 +1,172 @@
+<div class="min-vh-100 d-flex align-items-center position-relative overflow-hidden" 
+     style="background: linear-gradient(135deg, #0a0a1f, #1a1a3a, #0f0c29); color: #e0e7ff;">
+
+  <!-- Fondo animado con líneas de conexión (red IoT) -->
+  <div class="position-absolute top-0 start-0 w-100 h-100 opacity-10">
+    <svg class="w-100 h-100">
+      <defs>
+        <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+          <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#00d4ff" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#grid)" />
+      <!-- Líneas dinámicas simulando red -->
+      <circle cx="20%" cy="30%" r="4" fill="#00d4ff">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="70%" cy="70%" r="4" fill="#00d4ff">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="20%" y1="30%" x2="70%" y2="70%" stroke="#00d4ff" stroke-width="1" opacity="0.4">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="8s" repeatCount="indefinite"/>
+      </line>
+    </svg>
+  </div>
+
+  <div class="container position-relative z-10">
+
+    <!-- Header principal -->
+    <div class="text-center mb-5">
+      <h1 class="display-2 fw-bold mb-3">
+        <span class="text-primary">SYS</span><span class="text-info">LINK</span>
+        <span style="color:#00ffea; text-shadow: 0 0 30px #00ffea;"> CONTROL</span>
+      </h1>
+      <h2 class="display-6 fw-light text-cyan mb-4">
+        Sistema de Integración y Telemetría para Máquinas Expendedoras
+      </h2>
+
+      <!-- Contador animado en vivo -->
+      <div class="row justify-content-center my-5">
+        <div class="col-auto">
+          <div class="bg-dark bg-opacity-70 rounded-4 px-5 py-4 border border-primary shadow-lg">
+            <h3 class="text-primary mb-1">
+              <i class="fas fa-satellite-dish"></i> 
+              <span class="counter" data-target="248">0</span> 
+              Máquinas Conectadas
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <a routerLink="/login" class="btn btn-primary btn-lg px-5 shadow-lg border-0">
+          <i class="fas fa-sign-in-alt me-2"></i> Iniciar Sesión
+        </a>
+        <a routerLink="/registro" class="btn btn-outline-cyan btn-lg px-5 ms-3 shadow-lg">
+          <i class="fas fa-user-plus me-2"></i> Crear Cuenta
+        </a>
+      </div>
+    </div>
+
+    <!-- Beneficios clave -->
+    <div class="row g-5 justify-content-center mt-5">
+      <div class="col-md-4">
+        <div class="text-center p-4 bg-dark bg-opacity-50 rounded-4 border border-primary shadow-sm">
+          <i class="fas fa-broadcast-tower fa-4x text-primary mb-4" style="filter: drop-shadow(0 0 20px #3b82f6);"></i>
+          <h4 class="fw-bold text-info">Telemetría en Tiempo Real</h4>
+          <p class="small opacity-90">Ventas, alertas, temperatura, stock y estado técnico al instante.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="text-center p-4 bg-dark bg-opacity-50 rounded-4 border border-info shadow-sm">
+          <i class="fas fa-network-wired fa-4x text-info mb-4" style="filter: drop-shadow(0 0 20px #0ea5e9);"></i>
+          <h4 class="fw-bold text-info">Integración MDB + Cashless</h4>
+          <p class="small opacity-90">Protocolo MDB, tarjetas, QR, Nayax, billeteros y monederos electrónicos.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="text-center p-4 bg-dark bg-opacity-50 rounded-4 border border-cyan shadow-sm">
+          <i class="fas fa-shield-alt fa-4x text-cyan mb-4" style="filter: drop-shadow(0 0 20px #00d4ff);"></i>
+          <h4 class="fw-bold text-cyan">Conexión Segura 4G/WiFi</h4>
+          <p class="small opacity-90">Módulos UM con doble SIM + WiFi. Redundancia total.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Máquinas destacadas -->
+    <div class="row justify-content-center mt-5 g-5">
+      <div class="col-lg-5">
+        <div class="card bg-dark border-primary shadow-lg h-100 overflow-hidden rounded-4">
+          <img src="https://images.unsplash.com/photo-1620142708137-90e7b4ebc22b?auto=format&fit=crop&w=800&q=80" 
+               class="card-img-top" style="height: 220px; object-fit: cover;">
+          <div class="card-body text-white">
+            <h5 class="text-primary"><i class="fas fa-cookie-bite me-2"></i> Snacks & Bebidas</h5>
+            <p class="small opacity-80">Control de espirales • Caducidad • Nivel de stock • Temperatura</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card bg-dark border-info shadow-lg h-100 overflow-hidden rounded-4">
+          <img src="https://images.unsplash.com/photo-1518811829466-1372392d4544?auto=format&fit=crop&w=800&q=80" 
+               class="card-img-top" style="height: 220px; object-fit: cover;">
+          <div class="card-body text-white">
+            <h5 class="text-info"><i class="fas fa-coffee me-2"></i> Café Premium</h5>
+            <p class="small opacity-80">Molido • Agua • Limpieza • Consumo energético • Dosis exacta</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-center mt-5 pt-5">
+      <p class="text-light opacity-70">
+        © 2025 <strong class="text-info">SysLink Control</strong> • Proyecto Final de Integración de Sistemas
+      </p>
+      <p class="text-cyan small">
+        <i class="fas fa-lock"></i> Conexión encriptada • 
+        <i class="fas fa-cloud"></i> Cloud Ecuador • 
+        <i class="fas fa-headset"></i> Soporte 24/7
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Animaciones suaves y contador -->
+<style>
+  .counter {
+    font-weight: bold;
+    font-size: 2rem;
+  }
+  .card {
+    transition: all 0.4s ease;
+    backdrop-filter: blur(10px);
+  }
+  .card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0, 212, 255, 0.4) !important;
+    border-color: #00ffea !important;
+  }
+  .text-cyan { color: #00ffea !important; }
+  .btn-outline-cyan {
+    border-color: #00d4ff;
+    color: #00d4ff;
+  }
+  .btn-outline-cyan:hover {
+    background: #00d4ff;
+    color: #000;
+  }
+</style>
+
+<!-- Contador animado (JavaScript mínimo) -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll('.counter');
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      const increment = target / 100;
+      let current = 0;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          counter.textContent = target;
+          clearInterval(timer);
+        } else {
+          counter.textContent = Math.floor(current);
+        }
+      }, 30);
+    });
+  });
+</script>
